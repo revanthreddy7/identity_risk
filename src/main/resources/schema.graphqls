@@ -1,0 +1,11 @@
+type RiskScore {
+  token: String!
+  score: Int!
+  tier: String!
+  reasons: [String!]!
+  createdAt: String!
+}
+
+type Query {
+  scoreByToken(token: String!): RiskScore
+}

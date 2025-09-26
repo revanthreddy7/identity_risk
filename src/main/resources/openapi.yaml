@@ -1,0 +1,19 @@
+openapi: 3.0.3
+info: { title: Identity Risk API, version: "0.1.0" }
+paths:
+  /risk/score:
+    post:
+      summary: Compute risk for a phone number + context
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                phoneNumber: { type: string }
+                deviceId: { type: string }
+                ip: { type: string }
+      responses:
+        "200":
+          description: ok
