@@ -1,0 +1,9 @@
+### score now
+POST http://localhost:8080/risk/score
+Content-Type: application/json
+
+{
+  "phoneNumber": "+1 415 555 1212",
+  "deviceId": "dev_abc",
+  "ip": "1.2.3.4"
+}

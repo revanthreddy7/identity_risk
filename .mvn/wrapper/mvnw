@@ -1,0 +1,3 @@
+#!/bin/sh
+MVN_CMD="mvn"
+exec "$MVN_CMD" "$@"
